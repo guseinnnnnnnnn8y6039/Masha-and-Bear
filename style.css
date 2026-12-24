@@ -1,0 +1,469 @@
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    min-height: 100vh;
+
+    font-family: Arial, sans-serif;
+
+    color: white;
+
+
+
+    background:
+
+    linear-gradient(rgba(2, 8, 25, 0.65),
+
+    rgba(2, 8, 25, 0.75)),
+
+    url("background.jpg");
+
+
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-attachment: fixed;
+
+
+
+    transition: 0.4s;
+
+}
+
+
+
+/* Шапка */
+
+
+
+header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 30px 6%;
+
+}
+
+
+
+.logo {
+
+    font-size: 30px;
+
+    font-family: cursive;
+
+}
+
+
+
+button {
+
+    cursor: pointer;
+
+    color: white;
+
+    background: rgba(255,255,255,0.12);
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    padding: 12px 20px;
+
+    border-radius: 20px;
+
+    transition: 0.3s;
+
+}
+
+
+
+button:hover {
+
+    background: #d99b42;
+
+    transform: translateY(-3px);
+
+}
+
+
+
+/* Основная часть */
+
+
+
+main {
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    padding: 50px 5%;
+
+    gap: 30px;
+
+}
+
+
+
+.content {
+
+    text-align: center;
+
+}
+
+
+
+h1 {
+
+    font-size: 65px;
+
+    font-family: cursive;
+
+    color: #ffda91;
+
+    text-shadow: 0 0 20px orange;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+/* Таймер */
+
+
+
+.timer {
+
+    display: flex;
+
+    gap: 15px;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+}
+
+
+
+.time-box {
+
+    width: 125px;
+
+    padding: 20px 10px;
+
+    background: rgba(15, 20, 45, 0.8);
+
+    border: 1px solid #ffc96b;
+
+    border-radius: 20px;
+
+    box-shadow: 0 0 20px rgba(255,190,80,0.4);
+
+}
+
+
+
+.time-box span {
+
+    font-size: 48px;
+
+    font-weight: bold;
+
+    color: #ffdb91;
+
+    text-shadow: 0 0 15px orange;
+
+}
+
+
+
+.time-box p {
+
+    margin-top: 8px;
+
+}
+
+
+
+h3 {
+
+    margin-top: 35px;
+
+}
+
+
+
+/* Подарок */
+
+
+
+.gift {
+
+    font-size: 80px;
+
+    border: none;
+
+    background: transparent;
+
+}
+
+
+
+.gift:hover {
+
+    transform: scale(1.2) rotate(10deg);
+
+    background: transparent;
+
+}
+
+
+
+/* Календарь */
+
+
+
+.calendar {
+
+    width: 320px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    background: rgba(15,20,45,0.8);
+
+    border: 1px solid rgba(255,255,255,0.4);
+
+    border-radius: 25px;
+
+    backdrop-filter: blur(10px);
+
+}
+
+
+
+.calendar h2 {
+
+    margin-bottom: 20px;
+
+}
+
+
+
+.calendar-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 10px;
+
+}
+
+
+
+.day {
+
+    padding: 13px 5px;
+
+    border-radius: 10px;
+
+    background: #373b59;
+
+    border: 1px solid #aaa;
+
+}
+
+
+
+.day.opened {
+
+    background: #a64c32;
+
+    border-color: #ffdb91;
+
+}
+
+
+
+/* Нижняя часть */
+
+
+
+footer {
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    padding: 30px;
+
+}
+
+
+
+.wish {
+
+    background: rgba(15,20,45,0.8);
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    max-width: 400px;
+
+}
+
+
+
+/* Окно сюрприза */
+
+
+
+.modal {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(0,0,0,0.8);
+
+    justify-content: center;
+
+    align-items: center;
+
+    z-index: 10;
+
+}
+
+
+
+.modal-content {
+
+    position: relative;
+
+    background: #202640;
+
+    padding: 45px;
+
+    border-radius: 25px;
+
+    text-align: center;
+
+    border: 1px solid gold;
+
+    max-width: 400px;
+
+}
+
+
+
+.modal-content p {
+
+    margin-top: 20px;
+
+    line-height: 1.6;
+
+}
+
+
+
+.close {
+
+    position: absolute;
+
+    top: 8px;
+
+    right: 12px;
+
+    border: none;
+
+    background: transparent;
+
+    font-size: 25px;
+
+}
+
+
+
+/* Светлая тема */
+
+
+
+body.light {
+
+    background: linear-gradient(135deg, #7ab9e8, #e5c8ef);
+
+}
+
+
+
+body.light .time-box,
+
+body.light .calendar,
+
+body.light .wish {
+
+    background: rgba(30,60,100,0.75);
+
+}
+
+
+
+/* Адаптация */
+
+
+
+@media (max-width: 800px) {
+
+    main {
+
+        flex-direction: column;
+
+    }
+
+
+
+    h1 {
+
+        font-size: 45px;
+
+    }
+
+
+
+    footer {
+
+        flex-direction: column;
+
+    }
+
+}
